@@ -14,6 +14,6 @@
 - Reduced-motion fallback exists in CSS; actual OS reduced-motion emulation remains untested.
 - Native zoom shortcuts did not change the observed viewport or device pixel ratio. Actual 200% browser zoom is unverified, not passed.
 - Spoken screen reader and external usability study: not performed.
-- First official performance report: pending.
-- Deployment, artifact/hosted equality and hosted interactions: pending.
+- First official PageSpeed Insights API attempts returned HTTP429 for mobile and desktop; no performance score is available.
+- Initial deployment at 2a185e9 passed on CI attempt2 after enabling Pages. All8 actual artifact/local/hosted files matched. Hosted calculator, case408 and real export were checked. Direct #sources loading initially failed and was repaired; the repair requires a fresh deployment check.
 - Sent/existing-thread checks and final outreach draft: pending; no send authorized.

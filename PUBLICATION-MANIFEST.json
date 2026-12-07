@@ -3,7 +3,7 @@
   "files": {
     "run.py": "f5d4b5910de411078249d964684a1be95766852eccf4bdd5a6b22b1f7ff06809",
     "check.py": "502af707285b389a4ce042e898e4816ee6b0a35ff375f433571b30791f572181",
-    "QUALITY.md": "7fcf087c9bcc94cf98663c182c668a307a35028bc9719b1d5f376b2373e44bca",
+    "QUALITY.md": "2d7b1199f7db10732d532735d82203e121cc7ca9a3e827121c003641b1d6f873",
     "README.md": "6de1079e277b76edff0dd4da6c3d7a56b81926ed49511c1d231e911fd62615c2",
     ".gitignore": "71b2ac46743139041179df01ecdccbf2ce3abf165d64bb76367729a115bc221c",
     "FINDINGS.md": "6f312aa693af80dea25d394710e1582cc801005f07537e3e2cfc5b721abfa5a5",
@@ -16,7 +16,7 @@
     "website/404.html": "9b92896b365c910c38929548302338506339108b6b4948073d8ebdb177001719",
     "website/.nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "website/findings.txt": "6f312aa693af80dea25d394710e1582cc801005f07537e3e2cfc5b721abfa5a5",
-    "website/app.js": "ed838353bf8cf9db535c7c19cc2f9010410f5da649a2f79d40a0d2abdbf96ee4",
+    "website/app.js": "b7cac24bc32a5e3cbcc32f202d96734429f0a4c2d4ea33a694d21053dc4a7481",
     "results/audit.json": "81223bbf1e72802904be0342f3b3f9d493eadfae24ad7abd63e0b3037f79e086",
     "results/independent-check.json": "e7c4e63fdedbfe5ba1baa8408cffd310d55611fa502cb811df112e1a9c362b3d",
     ".github/workflows/pages.yml": "84abc26671bf65923eb0ba52ed5449c129b4a284169d9e0419eaca59281989c6"

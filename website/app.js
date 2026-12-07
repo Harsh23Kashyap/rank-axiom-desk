@@ -50,4 +50,5 @@ async function load(){
 }
 $('kind').onchange=filter;$('case').onchange=drawCase;$('retry').onclick=load;
 $('export-case').onclick=()=>download({mode:'saved_result_replay',case_id:selected+1,case:audit.cases[selected]},`rank-axiom-case-${selected+1}.json`,'case-status');
+if(location.hash==='#sources')showPanel('argument');
 calculate();load();
