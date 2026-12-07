@@ -1,0 +1,25 @@
+{
+  "scope": "Reviewed public derivative; no private paper cache, correspondence, resume or execution history",
+  "files": {
+    "run.py": "f5d4b5910de411078249d964684a1be95766852eccf4bdd5a6b22b1f7ff06809",
+    "check.py": "502af707285b389a4ce042e898e4816ee6b0a35ff375f433571b30791f572181",
+    "QUALITY.md": "8a2ad1c6724597a7e5136635d7eb005755928a1499b6a6e4ec0a849509e88069",
+    "README.md": "6de1079e277b76edff0dd4da6c3d7a56b81926ed49511c1d231e911fd62615c2",
+    ".gitignore": "71b2ac46743139041179df01ecdccbf2ce3abf165d64bb76367729a115bc221c",
+    "FINDINGS.md": "6f312aa693af80dea25d394710e1582cc801005f07537e3e2cfc5b721abfa5a5",
+    "READING.md": "15090e093044842e93f452cc5d33d5e54b2fe3ccf6bc463e30ce8c2d1713563f",
+    "PROTOCOL.md": "1f0ffd22461ad188277b3e5e7ecf6afbaafd3363a4e6b083833c8138468b00f3",
+    "website/audit.json": "81223bbf1e72802904be0342f3b3f9d493eadfae24ad7abd63e0b3037f79e086",
+    "website/index.html": "836552a5fc7461fd518e7cc5d345b022120b8be719973df650b09fdb449737c2",
+    "website/independent-check.json": "e7c4e63fdedbfe5ba1baa8408cffd310d55611fa502cb811df112e1a9c362b3d",
+    "website/protocol.txt": "1f0ffd22461ad188277b3e5e7ecf6afbaafd3363a4e6b083833c8138468b00f3",
+    "website/404.html": "9b92896b365c910c38929548302338506339108b6b4948073d8ebdb177001719",
+    "website/.nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "website/findings.txt": "6f312aa693af80dea25d394710e1582cc801005f07537e3e2cfc5b721abfa5a5",
+    "website/app.js": "ed838353bf8cf9db535c7c19cc2f9010410f5da649a2f79d40a0d2abdbf96ee4",
+    "results/audit.json": "81223bbf1e72802904be0342f3b3f9d493eadfae24ad7abd63e0b3037f79e086",
+    "results/independent-check.json": "e7c4e63fdedbfe5ba1baa8408cffd310d55611fa502cb811df112e1a9c362b3d",
+    ".github/workflows/pages.yml": "84abc26671bf65923eb0ba52ed5449c129b4a284169d9e0419eaca59281989c6"
+  },
+  "note": "Manifest excludes itself and Git metadata. SHA-256 identifies full file bytes."
+}
