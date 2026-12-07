@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "comparisons_checked": 414,
+  "metrics_per_comparison": 2,
+  "corners_checked": 8,
+  "coalitions_checked": 32,
+  "permutations_per_game": 24,
+  "planted_arithmetic_corruption_rejected": true,
+  "planted_missing_case_rejected": true,
+  "input_sha256": "81223bbf1e72802904be0342f3b3f9d493eadfae24ad7abd63e0b3037f79e086",
+  "checker_sha256": "502af707285b389a4ce042e898e4816ee6b0a35ff375f433571b30791f572181",
+  "scope": "Same environment independent numerical implementation; no external peer review"
+}
