@@ -9,7 +9,7 @@
 - HTTP 503 and malformed audit JSON both showed the error state, then recovered to all 414 options after Try again.
 - 1440px desktop and 390px phone inspected and captured; no page-wide overflow at these sizes. Mobile clipped tabs were repaired and rechecked.
 - Axe 4.11: first run found one contrast violation and one incomplete ARIA check. Both repaired. Final witness, case browser and expanded argument each have zero violations and zero incomplete checks, scoped to the application frame and excluding injected browser extensions.
-- Six declared palette combinations measured at 5.24:1 or higher. This does not claim every possible rendered combination was manually inspected.
+- Six declared palette combinations were measured for the initial palette; final palette additionally passed the release-view axe checks. This does not claim every possible rendered combination was manually inspected.
 - Visible focus CSS and keyboard tab-arrow behavior checked; a full keyboard-only walkthrough remains pending.
 - Reduced-motion fallback exists in CSS; actual OS reduced-motion emulation remains untested.
 - Native zoom shortcuts did not change the observed viewport or device pixel ratio. Actual 200% browser zoom is unverified, not passed.
